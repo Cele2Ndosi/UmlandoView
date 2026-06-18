@@ -87,26 +87,8 @@ The bottom of the results shows a **side-by-side split** of the original text vs
 
 ---
 
-## Hackathon Alignment
-
-| Judging Criterion | Weight | How UmlandoView addresses it |
-|---|---|---|
-| Humanities Depth & Relevance | 30% | AI grounded in African epistemologies; surfaces bias, names erased voices, rewrites from within African experience |
-| Community Impact | 25% | Directly targets records (Land Acts, mining reports, missionary texts) that harmed SA communities |
-| Accessibility & Inclusivity | 20% | Runs in-browser, no login, plain language UI, preloaded examples lower the barrier to entry |
-| Creativity & Innovation | 15% | Counter-narrative overlay is a novel digital humanities approach |
-| Sustainability & Future Potential | 10% | Stateless, free-tier viable, extensible to PDF upload and archive saving |
-
----
-
 ## Security Notes
 
 - Your API key is stored in `.env` only — it never appears in the UI
 - `.env` is in `.gitignore` and will not be committed if you push to GitHub
 - The key is only ever sent directly to `api.groq.com` — nowhere else
-
----
-
-## Contact
-
-AADHIH Project · chs-adh@unisa.ac.za
